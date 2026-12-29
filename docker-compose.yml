@@ -22,4 +22,4 @@ cd ~/docker-registry
 docker run --rm --entrypoint htpasswd httpd:2 -Bbn myuser mypassword > auth/htpasswd
 
 
-brks:$apr1$z46t3ekf$jEcNeqBSH1CBDo0KGN0gW0
+brks:$apr1$etq0iv6z$Z6I0i/9nUDM.wIT4plxkv1
