@@ -20,3 +20,6 @@ mkdir -p ~/docker-registry/auth ~/docker-registry/data
 cd ~/docker-registry
 
 docker run --rm --entrypoint htpasswd httpd:2 -Bbn myuser mypassword > auth/htpasswd
+
+
+brks:$apr1$z46t3ekf$jEcNeqBSH1CBDo0KGN0gW0
